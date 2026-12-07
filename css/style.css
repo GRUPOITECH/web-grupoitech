@@ -57,7 +57,7 @@
 }
 .top-bar{
 	position: relative;
-	background-color: #1BA8F1;
+	background-color: #666666;
 	padding: 13px 0;
 }
 .top-bar .top-bar-wrapper{
@@ -159,7 +159,7 @@
 	position: absolute;
 	top: 40%;
 	right: -10px;
-	color: #1BA8F1;
+	color: #666666;
 	color: rgba(0, 0, 0, 0.3);
     font-size: 12px;
     -webkit-transition: 0.5s;
@@ -195,7 +195,7 @@
 }
 .menu-wrapper .menu-option .search-icon {
 	display: inline-block;
-	color: #1BA8F1;
+	color: #666666;
 	cursor: pointer;
 }
 .menu-wrapper .menu-option .menu-btn{
@@ -203,9 +203,9 @@
 }
 .menu-wrapper .menu-option .menu-btn a{
 	display: inline-block;
-	color: #1BA8F1;
+	color: #666666;
 	font-size: 15px;
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
 	padding: 10px 20px;
 }
 .sticky-menu .menu-wrapper .menu-option ul li a{
@@ -246,7 +246,7 @@
 	padding: 5px 10px 5px 20px;
 }
 .menu-wrapper .main-menu ul ul li:hover a{
-	color: #1BA8F1;
+	color: #666666;
 }
 .menu-wrapper .main-menu ul li:hover ul li a:before{
 	display: none;
@@ -263,13 +263,16 @@
 }
 .section-title h4{
 	display: inline-block;
-	color: #1BA8F1;
+	color: #666666;
 	font-size: 16px;
 	font-weight: bold;
 	margin: 15px 0 15px;
 	padding: 7px 15px;
 	background-color: rgba(27, 168, 241, 0.1);
-	border-left: 3px solid #1BA8F1;
+	border-left: 3px solid #666666;
+}
+#service-section .section-title {
+	display: none;
 }
 .section-title h2{
 	font-size: 40px;
@@ -281,7 +284,7 @@
 	overflow: hidden;
 	height: 3px;
 	width: 60px;
-	background: #1BA8F1;
+	background: #666666;
 	right: 0;
 	left: 0;
 	margin: 0 auto;
@@ -333,8 +336,8 @@
 	margin-bottom: 0;
 }
 .section-title.style-two .button a{
-	color: #1BA8F1;
-	border: 1px solid #1BA8F1;
+	color: #666666;
+	border: 1px solid #666666;
 	padding: 10px 20px;
 	font-size: 14px;
 	text-transform: uppercase;
@@ -400,7 +403,7 @@
 }
 .banner-carousel .active .slide-item .slide-content h1 span{
 	color: #fff;
-	-webkit-text-fill-color: #1BA8F1;
+	-webkit-text-fill-color: #E08410;
     -webkit-text-stroke-width: 1px;
 }
 .banner-carousel .active .slide-item .slide-content p{
@@ -414,8 +417,15 @@
 	margin-right: 20px;
 }
 .banner-carousel .slide-item .slide-content .slide-button .button1{
-	background-color: #1BA8F1;
-	border: 1px solid #1BA8F1;
+	background-color: #E08410;
+	border: 1px solid #E08410;
+}
+.banner-carousel .slide-item .slide-content .slide-button .button1:hover{
+	background-color: #C86E0D;
+	border: 1px solid #C86E0D;
+	box-shadow: 0 15px 35px rgba(255, 255, 255, 0.5);
+	transition: all 0.3s ease;
+	transform: scale(1.05);
 }
 .banner-carousel .slide-item .slide-content .slide-button a{
 	display: inline-block;
@@ -430,6 +440,14 @@
 .banner-carousel .slide-item .slide-content .slide-button a:hover{
 	border-color: #000;
 	background: #000;
+}
+.banner-carousel .slide-item .slide-content .slide-button .button2:hover{
+	background: transparent;
+	border-color: #fff;
+	color: #fff;
+	box-shadow: 0 15px 35px rgba(255, 255, 255, 0.4);
+	transition: all 0.3s ease;
+	transform: scale(1.05);
 }
 
 /* About Section */
@@ -457,7 +475,7 @@
 .about-section .bullet-point-text ul li i{
 	font-size: 24px;
 	padding-right: 35px;
-	color: #1BA8F1;
+	color: #666666;
 }
 .about-section .author{
 	padding-top: 25px;
@@ -474,7 +492,7 @@
 .about-section .author .image::before{
 	content: '';
 	position: absolute;
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
 	height: 100%;
 	width: 100%;
 	border-radius: 50%;
@@ -555,7 +573,7 @@
     height: 340px;
     width: 160px;
     padding: 5px;
-    background: #1BA8F1;
+    background: #666666;
     position: absolute;
     top: 35px;
     right: 60px;
@@ -587,7 +605,7 @@
 
 /* Service Section */
 #service-section{
-	background: #f1f6fc;
+	background: #DBDBDB;
 	padding: 85px 0 100px;
 }
 #service-section .service-box{
@@ -607,19 +625,7 @@
     height: 100%;
 }
 #service-section .service-box .service-number{
-	position: absolute;
-    right: 0;
-    bottom: 0;
-    font-size: 85px;
-    font-weight: 800;
-    font-family: 'Open Sans', sans-serif;
-    line-height: 72px;
-    color: #f4f6f6;
-    transition: all 0.3s linear;
-    -webkit-transition: all 0.3s linear;
-    -moz-transition: all 0.3s linear;
-    -o-transition: all 0.3s linear;
-    -ms-transition: all 0.3s linear;
+	display: none;
 }
 #service-section .row{
 	display: flex;
@@ -649,7 +655,7 @@
 	position: absolute;
 	height: 100%;
 	width: 100%;
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
 	border-radius: 50%;
 	left: 0;
 }
@@ -665,7 +671,7 @@
 	width: 70px;
 	line-height: 70px;
 	text-align: center;
-	background: #1BA8F1;
+	background: #666666;
 	border-radius: 50%;
 }
 #service-section .service-box .service-content{
@@ -693,8 +699,13 @@
     margin-top: auto;
     font-size: 14px;
     font-weight: bold;
-    color: #1BA8F1;
+    color: #666666;
     text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+#service-section .service-box .service-content .service-btn:hover{
+	box-shadow: 0 15px 35px rgba(255, 255, 255, 0.5);
+	transform: scale(1.05);
 }
 #service-section .service-box .service-content .service-btn i{
 	margin-right: 8px;
@@ -733,7 +744,7 @@
 	position: absolute;
 	height: 100%;
 	width: 100%;
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
 	border-radius: 50%;
 	left: 0;
 }
@@ -749,7 +760,7 @@
 	width: 70px;
 	line-height: 70px;
 	text-align: center;
-	background: #1BA8F1;
+	background: #666666;
 	border-radius: 50%;
 }
 #choose-us .icon-box .content{
@@ -761,7 +772,7 @@
 
 /* Team Section */
 #team-section{
-	background: #f1f6fc;
+	background: #E0E0E0;
 	padding: 85px 0 70px;
 }
 #team-section .single-team{
@@ -799,7 +810,7 @@
 	display: flex;
 }
 #team-section .social-icons i{
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
     height: 40px;
     width: 40px;
     line-height: 40px;
@@ -889,7 +900,7 @@ Call To Action
 
 #call-to-action .video-icon i{
 	font-size: 30px;
-	color: #1BA8F1;
+	color: #666666;
 	width: 90px;
 	height: 90px;
 	display: inline-block;
@@ -960,8 +971,8 @@ Call To Action
 	transition: 0.5s;
 }
 #call-to-action .form-area form button:hover{
-	background: #1BA8F1;
-	border: 1px solid #1BA8F1;
+	background: #666666;
+	border: 1px solid #666666;
 }
 
 /* Case studies */
@@ -997,7 +1008,7 @@ Call To Action
 #case-studies .item .action{
 	height: 100px;
     width: 290px;
-    background: #1BA8F1;
+    background: #666666;
     padding: 20px 30px;
     position: absolute;
     left: 0;
@@ -1032,7 +1043,7 @@ Call To Action
     height: 40px;
     width: 40px;
     line-height: 40px;
-    color: #1BA8F1;
+    color: #666666;
     text-align: center;
     position: absolute;
     top: 0;
@@ -1092,7 +1103,7 @@ Call To Action
 #testimonial .testimonial-wrapper .image::before{
 	content: '';
 	position: absolute;
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
 	height: 100%;
 	width: 100%;
 	border-radius: 50%;
@@ -1115,7 +1126,7 @@ Call To Action
 
 /* Blog Section */
 #blog{
-	background: #f1f6fc;
+	background: #E0E0E0;
 	padding: 85px 0 45px 0;
 }
 #blog.style1{
@@ -1171,7 +1182,7 @@ Call To Action
 	font-size: 18px;
 }
 #blog .single-blog .content .meta ul li a{
-	color: #1BA8F1;
+	color: #666666;
 }
 #blog .single-blog .content .title h3{
 	font-size: 24px;
@@ -1182,7 +1193,7 @@ Call To Action
 	margin-bottom: 20px;
 }
 #blog .single-blog .content .button a{
-	color: #1BA8F1;
+	color: #666666;
 	font-size: 14px;
 	font-weight: bold;
 	text-transform: uppercase;
@@ -1240,9 +1251,9 @@ Call To Action
 	transition: 0.5s;
 }
 #footer .about .social-icon a:hover i{
-	background: #1BA8F1;
+	background: #666666;
 	color: #fff;
-	border: 1px solid #1BA8F1;
+	border: 1px solid #666666;
 }
 #footer .quick-link{
 	margin-bottom: 40px;
@@ -1274,7 +1285,7 @@ Call To Action
 	transition: 0.5s;
 }
 #footer .quick-link ul li a:hover{
-	color: #1BA8F1;
+	color: #666666;
 	padding-left: 10px;
 }
 #footer .address{
@@ -1328,7 +1339,7 @@ Call To Action
 	border-left: 1px solid #fff;
 }
 #footer .contact .subscribe button i{
-	color: #1BA8F1;
+	color: #666666;
 	font-size: 14px;
 	margin-right: 0;
 }
@@ -1358,7 +1369,7 @@ Call To Action
 	font-size: 16px;
 }
 #footer .copyright-menu ul li a:hover{
-	color: #1BA8F1;
+	color: #666666;
 }
 
 /*================
@@ -1528,7 +1539,7 @@ Home 2
 	margin-right: 150px;
 }
 #hero-section .text-wrapper hr{
-	border-top: 1px solid #1BA8F1;
+	border-top: 1px solid #666666;
 	margin: 30px 0;
 }
 #hero-section .text-wrapper h4{
@@ -1558,8 +1569,8 @@ Home 2
 	font-weight: 600;
 }
 #hero-section .text-wrapper .about-btn:hover{
-	background: #1BA8F1;
-	border-color: #1BA8F1;
+	background: #666666;
+	border-color: #666666;
 }
 #hero-section .feature-box{
 	position: relative;
@@ -1587,7 +1598,7 @@ Home 2
 	text-align: center;
 	line-height: 60px;
 	font-size: 40px;
-	color: #1BA8F1;
+	color: #666666;
 }
 
 /* About 2*/
@@ -1624,8 +1635,8 @@ Home 2
 }
 
 .about-tabs .tabs .tab.active {
-	border-color: #1BA8F1;
-	color: #1BA8F1;
+	border-color: #666666;
+	color: #666666;
 }
 
 .about-tabs .content {
@@ -1655,7 +1666,7 @@ Home 2
 	position: absolute;
 	height: 6px;
 	width: 6px;
-	background-color: #1BA8F1;
+	background-color: #666666;
 	left: 5px;
 	top: 50%;
 	transform: translateY(-50%);
@@ -1679,7 +1690,7 @@ Home 2
 	font-weight: 600;
 	text-transform: uppercase;
 	padding: 10px 20px;
-	background-color: #1BA8F1;
+	background-color: #666666;
 	margin-top: 20px;
 }
 
@@ -1697,7 +1708,7 @@ Home 2
 	position: relative;
 	height: 6px;
 	width: 6px;
-	background-color: #1BA8F1;
+	background-color: #666666;
 	margin-right: 15px;
 	border-radius: 50%;
 }
@@ -1760,13 +1771,13 @@ Home 2
 	font-weight: 700;
 }
 #choose-us2 .content ul li i{
-	color: #1BA8F1;
+	color: #666666;
 	margin-right: 15px;
 }
 
 /* Team 2 */
 #team-section.style2{
-	background-color: #f1f6fc;
+	background-color: #E0E0E0;
 }
 
 /* Call to Action */
@@ -1784,7 +1795,7 @@ Home 2
 	width: 100%;
 	left: 0;
 	top: 0;
-	background: linear-gradient(to right, #363795, #1BA8F1);
+	background: linear-gradient(to right, #363795, #666666);
 	opacity: 0.95;
 }
 .call-to-action.style2 .content{
@@ -1844,7 +1855,7 @@ Home 2
     padding-top: 5px;
 }
 .pricing .plan-features p b{
-	color: #1BA8F1;
+	color: #666666;
 }
 .pricing .pricing-box .pricing-btn {
     display: inline-block;
@@ -1853,7 +1864,7 @@ Home 2
     font-weight: 600;
     text-transform: uppercase;
     padding: 10px 20px;
-    background-color: #1BA8F1;
+    background-color: #666666;
     margin-top: 48px;
 }
 
@@ -1918,7 +1929,7 @@ Home 2
 	color: #fff;
 	font-size: 16px;
 	font-weight: bold;
-    background: #1BA8F1;
+    background: #666666;
     padding: 18px 35px;
 }
 .hero-video .text-wrapper .button-set a.button2{
@@ -1996,7 +2007,7 @@ Inner Pages Style Area
 }
 .pagination-area ul li a:hover,
 .pagination-area ul li a.active{
-	color: #1BA8F1;
+	color: #666666;
 }
 /* Blog Page */
 #blog.page{
@@ -2033,7 +2044,7 @@ Inner Pages Style Area
 }
 #blog-details .content-area .blog-meta ul li i{
 	margin-right: 5px;
-	color: #1BA8F1;
+	color: #666666;
 }
 #blog-details .content-area .blog-meta ul li a{
 	color: #6d6d6d;
@@ -2044,7 +2055,7 @@ Inner Pages Style Area
 	margin-top: 20px;
 	background: #f7f7f7;
 	padding: 30px;
-	border-left: 4px solid #1BA8F1;
+	border-left: 4px solid #666666;
 	font-style: italic;
 }
 #blog-details .content-area .blog-button{
@@ -2057,7 +2068,7 @@ Inner Pages Style Area
 #blog-details .content-area .blog-button .prev-button a,
 #blog-details .content-area .blog-button .next-button a{
 	padding: 10px 20px;
-	background-color: #1BA8F1;
+	background-color: #666666;
 	font-size: 14px;
 	color: #fff;
 	display: block;
@@ -2080,7 +2091,7 @@ Inner Pages Style Area
 }
 #blog-details .comment-area ol li .comment-body{
 	position: relative;
-	background-color: #f1f6fc;
+	background-color: #E0E0E0;
 	padding: 25px 40px;
 }
 #blog-details .comment-area ol li .comment-body .comment-meta{
@@ -2128,7 +2139,7 @@ Inner Pages Style Area
 	transition: 0.5s;
 }
 #blog-details .comment-area ol li .comment-body .reply a:hover{
-	background: #1BA8F1;
+	background: #666666;
 }
 #blog-details .comment-area ol li ol li{
 	margin-top: 20px;
@@ -2168,7 +2179,7 @@ Inner Pages Style Area
 }
 #blog-details .comment-area .comment-respond .form-submit input{
 	display: inline-block;
-	background: #1BA8F1;
+	background: #666666;
 	border: none;
 	color: #fff;
 	padding: 10px 20px;
@@ -2190,7 +2201,7 @@ Inner Pages Style Area
 #blog-details .comment-area .comment-respond .comment-form-author input:focus,
 #blog-details .comment-area .comment-respond .comment-form-email input:focus,
 #blog-details .comment-area .comment-respond .comment-form-url input:focus{
-	border-color: #1BA8F1;
+	border-color: #666666;
 }
 
 #blog-details .sidebar-area .widget-title{
@@ -2210,7 +2221,7 @@ Inner Pages Style Area
 	overflow: hidden;
 	height: 3px;
 	width: 60px;
-	background: #1BA8F1;
+	background: #666666;
 	right: 0;
 	left: 0;
 	margin: 0 0;
@@ -2278,7 +2289,7 @@ Inner Pages Style Area
 }
 #blog-details .sidebar-area .search-form form input:focus{
 	outline: none;
-	border-color: #1BA8F1;
+	border-color: #666666;
 }
 #blog-details .sidebar-area .categories{
 	margin-bottom: 40px;
@@ -2299,7 +2310,7 @@ Inner Pages Style Area
 	border-bottom: 1px solid #eee;
 }
 #blog-details .sidebar-area .categories ul li i{
-	color: #1BA8F1;
+	color: #666666;
 	margin-right: 10px;
 	margin-top: 2px;
 }
@@ -2360,8 +2371,8 @@ Inner Pages Style Area
 	transition: 0.5s;
 }
 #blog-details .sidebar-area .tags .tag-list a:hover{
-	background: #1BA8F1;
-	border-color: #1BA8F1;
+	background: #666666;
+	border-color: #666666;
 	color: #fff;
 }
 #blog-details .sidebar-area .archives ul{
@@ -2377,7 +2388,7 @@ Inner Pages Style Area
 	padding-left: 18px;
 }
 #blog-details .sidebar-area .archives ul li i{
-	color: #1BA8F1;
+	color: #666666;
 	margin-right: 10px;
 }
 #blog-details .sidebar-area .archives ul li:last-child{
@@ -2392,10 +2403,31 @@ Inner Pages Style Area
 .contact-info{
 	margin: 100px 0;
 }
+.contact-info .section-title {
+	display: none;
+}
+.contact-info .row {
+	display: flex;
+	align-items: stretch;
+	gap: 20px;
+}
+.contact-info .col-md-4 {
+	display: flex;
+	flex: 1;
+	width: 33.333%;
+	padding: 0;
+}
 .contact-info .contact-box{
-	background: #f1f6fc;
+	background: #DBDBDB;
 	padding: 20px;
 	text-align: center;
+	height: 180px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	box-sizing: border-box;
 }
 .contact-info .contact-box .icon{
 	font-size: 35px;
@@ -2406,7 +2438,7 @@ Inner Pages Style Area
 }
 .contact-info .contact-box:hover .icon i{
 	opacity: 1;
-	color: #1BA8F1;
+	color: #666666;
 	transform: scale(1.1);
 }
 .contact-form{
@@ -2428,7 +2460,7 @@ Inner Pages Style Area
 }
 .contact-form form textarea:focus,
 .contact-form form input:focus{
-	border-color: #1BA8F1;
+	border-color: #666666;
 }
 .contact-form form textarea{
 	border: 1px solid #c6c7c9;
@@ -2444,8 +2476,8 @@ Inner Pages Style Area
 	transition: 0.5s;
 }
 .contact-form form .contact-button{
-	border: 1px solid #1BA8F1;
-	background: #1BA8F1;
+	border: 1px solid #666666;
+	background: #666666;
 	outline: none;
 	padding: 10px 20px;
 	font-size: 14px;
@@ -2461,14 +2493,30 @@ Inner Pages Style Area
 	background: #000;
 	border: 1px solid #000;
 }
+/* Map link */
+.contact-form .map-wrapper{
+	position: relative;
+}
+.contact-form .map-link{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
 /* WhatsApp Button */
 .contact-form form .whatsapp-btn{
-	border: 1px solid #25D366;
-	background: #25D366;
+	border: 1px solid #25D366 !important;
+	background: #25D366 !important;
+	color: #fff !important;
+	transition: all 0.3s ease !important;
 }
 .contact-form form .whatsapp-btn:hover{
-	background: #1fa952;
-	border: 1px solid #1fa952;
+	background: #1fa952 !important;
+	border: 1px solid #1fa952 !important;
+	box-shadow: 0 15px 35px rgba(255, 255, 255, 0.5) !important;
+	transition: all 0.3s ease !important;
+	transform: scale(1.05);
 }
 /* Portfolio page */
 #case-studies.page{
@@ -2495,7 +2543,7 @@ Inner Pages Style Area
 #portfolio-details .portfolio-header .details-box{
 	background-color: #fff;
 	margin: 30px;
-	border-top: 4px solid #1BA8F1;
+	border-top: 4px solid #666666;
 	padding: 54px 40px 50px 40px;
 }
 #portfolio-details .portfolio-header .details-box ul{
@@ -2574,7 +2622,7 @@ Inner Pages Style Area
 }
 #service-details .service-list ul li a.active,
 #service-details .service-list ul li a:hover{
-	background: #1BA8F1;
+	background: #666666;
 	color: #fff;
 	padding-left: 20px;
 }
@@ -2607,7 +2655,7 @@ Inner Pages Style Area
 	font-weight: 600;
 }
 #service-details .service-description ul li i{
-	color: #1BA8F1;
+	color: #666666;
 	font-size: 24px;
 	margin-right: 15px;
 }

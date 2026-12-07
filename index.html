@@ -119,7 +119,7 @@
 						<h1>Venta y reparación de <span>ordenadores</span></h1>
 						<p>Ordenadores y portátiles nuevos y reacondicionados. Diagnóstico, reparación y puesta a punto.</p>
 						<div class="slide-button">
-							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button1" href="javascript:void(0)" onclick="enviarPresupuesto(event)">Pide presupuesto</a>
 							<a class="button2" href="#">Saber más</a>
 						</div>
 					</div>
@@ -132,7 +132,7 @@
 						<h1>Venta y alquiler de <span>TPVs</span></h1>
 						<p>Terminales punto de venta para comercio y hostelería, con instalación, soporte y mantenimiento.</p>
 						<div class="slide-button">
-							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button1" href="javascript:void(0)" onclick="enviarPresupuesto(event)">Pide presupuesto</a>
 							<a class="button2" href="#">Saber más</a>
 						</div>
 					</div>
@@ -145,7 +145,7 @@
 						<h1>Instalación de <span>redes</span></h1>
 						<p>Redes cableadas y WiFi estables y seguras para tu negocio o tu hogar.</p>
 						<div class="slide-button">
-							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button1" href="javascript:void(0)" onclick="enviarPresupuesto(event)">Pide presupuesto</a>
 							<a class="button2" href="#">Saber más</a>
 						</div>
 					</div>
@@ -158,7 +158,7 @@
 						<h1>Alarmas y <span>videovigilancia</span></h1>
 						<p>Instalación de alarmas sin cuotas y cámaras con acceso desde el móvil.</p>
 						<div class="slide-button">
-							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button1" href="javascript:void(0)" onclick="enviarPresupuesto(event)">Pide presupuesto</a>
 							<a class="button2" href="#">Saber más</a>
 						</div>
 					</div>
@@ -731,11 +731,13 @@
 			<div class="row">
 				<div class="col-md-4">
 					<div class="contact-box">
-						<div class="icon"><i class="fa fa-map"></i></div>
-						<div class="text">
-							<h4>Dirección</h4>
-							<p>C/ Mercurio, 1 - Local.<br>Córdoba, 14014 (España)</p>
-						</div>
+						<a href="https://www.google.com/maps?cid=14127498659666409440&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
+							<div class="icon"><i class="fa fa-map"></i></div>
+							<div class="text">
+								<h4>Dirección</h4>
+								<p>C/ Mercurio, 1 - Local.<br>Córdoba, 14014 (España)</p>
+							</div>
+						</a>
 					</div>
 				</div>
 				<div class="col-md-4">
@@ -767,7 +769,7 @@
 	<div class="contact-form">
 		<div class="container">
 			<div class="row">
-				<div class="col-md-6">
+				<div class="col-md-8 offset-md-2">
 					<form id="whatsappForm" onsubmit="return sendWhatsapp(event)">
 						<div class="row">
 							<div class="col-md-12">
@@ -787,9 +789,6 @@
 							</div>
 						</div>
 					</form>
-				</div>
-				<div class="col-md-6">
-					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4366.279761897949!2d-4.75482342325745!3d37.892073305392934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6cdf4b334cf717%3A0xc40ef52e263937e0!2sGRUPO%20ITECH%20-%20Inform%C3%A1tica%2C%20videovigilancia%2C%20alarmas%2C%20TPVs.!5e1!3m2!1ses!2ses!4v1796609171466!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 				</div>
 			</div>
 		</div>
@@ -924,6 +923,34 @@
 			window.open(whatsappLink, '_blank');
 			
 			return false;
+		}
+
+		// Función para enviar presupuesto desde el carrusel
+		function enviarPresupuesto(event) {
+			event.preventDefault();
+			
+			// Encontrar el slide activo más cercano
+			const activeSlide = document.querySelector('.banner-carousel .active');
+			if (!activeSlide) return;
+			
+			// Obtener el h1 y extraer el texto completo
+			const h1 = activeSlide.querySelector('.slide-content h1');
+			if (!h1) return;
+			
+			// Obtener el texto del h1 (incluyendo el span)
+			let titulo = h1.textContent.trim();
+			
+			// Construir el mensaje
+			const whatsappMessage = `Hola, %0A%0A*Solicito presupuesto de: ${titulo}*`;
+			
+			// Número de WhatsApp (sin el +)
+			const whatsappNumber = '34627355297';
+			
+			// Crear el enlace de WhatsApp
+			const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+			
+			// Abrir WhatsApp
+			window.open(whatsappLink, '_blank');
 		}
 	</script>
 
