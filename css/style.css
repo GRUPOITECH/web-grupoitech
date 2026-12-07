@@ -607,6 +607,7 @@
 #service-section{
 	background: #DBDBDB;
 	padding: 85px 0 100px;
+	scroll-margin-top: 100px;
 }
 #service-section .service-box{
 	box-shadow: 0px 0px 20px 0px rgba(0,0,0,0.1);
