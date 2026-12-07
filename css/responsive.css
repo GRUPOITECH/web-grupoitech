@@ -321,6 +321,35 @@
 		margin: 0;
 	}
 
+	/* Service Section - Mobile Fix */
+	#service-section {
+		padding: 85px 0 20px;
+	}
+	#service-section .service-box {
+		margin-bottom: 80px;
+		margin-top: 20px;
+		padding: 100px 20px 40px;
+		min-height: auto;
+	}
+	#service-section .row {
+		row-gap: 50px;
+	}
+	#service-section .service-box .service-icon {
+		top: -40px;
+		width: 80px;
+		height: 80px;
+	}
+	#service-section .service-box .service-icon i {
+		font-size: 30px;
+		height: 60px;
+		width: 60px;
+		line-height: 60px;
+	}
+	#service-section .service-box .service-number {
+		font-size: 60px;
+		line-height: 50px;
+	}
+
 	/* Style Two */
 	.about-tabs .tabs{
 		display: block;
@@ -390,9 +419,25 @@
 		margin-bottom: 20px;
 	}
 
+	/* Case Studies - Hide in Mobile */
+	#case-studies {
+		display: none;
+	}
+
+	/* Contact Info - Reduce Margin */
+	.contact-info {
+		margin: -50px 0 0 0;
+		padding-top: 0;
+		position: relative;
+		z-index: 10;
+	}
+
 	/* Contact Page */
 	.contact-form form{
 		margin-bottom: 50px;
+	}
+	.contact-form iframe {
+		height: 250px !important;
 	}
 
 	/* Service Details Page */

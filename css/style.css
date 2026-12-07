@@ -2461,6 +2461,15 @@ Inner Pages Style Area
 	background: #000;
 	border: 1px solid #000;
 }
+/* WhatsApp Button */
+.contact-form form .whatsapp-btn{
+	border: 1px solid #25D366;
+	background: #25D366;
+}
+.contact-form form .whatsapp-btn:hover{
+	background: #1fa952;
+	border: 1px solid #1fa952;
+}
 /* Portfolio page */
 #case-studies.page{
 	padding: 100px 0 95px 0;

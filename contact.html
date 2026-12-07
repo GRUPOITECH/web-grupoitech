@@ -145,20 +145,24 @@
 				</div>
 				<div class="col-md-4">
 					<div class="contact-box">
-						<div class="icon"><i class="fas fa-phone-alt"></i></div>
-						<div class="text">
-							<h4>Phone</h4>
-							<p>+44 1632 960896</p>
-						</div>
+						<a href="tel:+34957437919" style="text-decoration: none; color: inherit;">
+							<div class="icon"><i class="fas fa-phone-alt"></i></div>
+							<div class="text">
+								<h4>Teléfono</h4>
+								<p>+34 957 43 79 19</p>
+							</div>
+						</a>
 					</div>
 				</div>
 				<div class="col-md-4">
 					<div class="contact-box">
-						<div class="icon"><i class="far fa-envelope"></i></div>
-						<div class="text">
-							<h4>Email</h4>
-							<p>itech-solution@example.com</p>
-						</div>
+						<a href="mailto:info@grupoitech.com?subject=Contacto desde grupoitech.com" style="text-decoration: none; color: inherit;">
+							<div class="icon"><i class="far fa-envelope"></i></div>
+							<div class="text">
+								<h4>Email</h4>
+								<p>info@grupoitech.com</p>
+							</div>
+						</a>
 					</div>
 				</div>
 			</div>
@@ -169,25 +173,22 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-6">
-					<form method="post" action="contact-form-handler.php">
+					<form id="whatsappForm" onsubmit="return sendWhatsapp(event)">
 						<div class="row">
-							<div class="col-md-6">
-								<input type="text" name="name" placeholder="Your Name">
-							</div>
-							<div class="col-md-6">
-								<input type="email" name="email" placeholder="Your Email">
-							</div>
-							<div class="col-md-6">
-								<input type="text" name="phone" placeholder="Your Phone">
-							</div>
-							<div class="col-md-6">
-								<input type="text" name="website" placeholder="Your Website">
+							<div class="col-md-12">
+								<input type="text" name="name" id="name" placeholder="Your Name" required>
 							</div>
 							<div class="col-md-12">
-								<textarea name="message" id="" cols="30" rows="10" placeholder="Message"></textarea>
+								<input type="email" name="email" id="email" placeholder="Your Email" required>
 							</div>
 							<div class="col-md-12">
-								<button type="submit" class="contact-button">Submit Now</button>
+								<input type="text" name="phone" id="phone" placeholder="Your Phone" required>
+							</div>
+							<div class="col-md-12">
+								<textarea name="message" id="message" cols="30" rows="10" placeholder="Message" required></textarea>
+							</div>
+							<div class="col-md-12">
+								<button type="submit" class="contact-button whatsapp-btn">Enviar Whatsapp</button>
 							</div>
 						</div>
 					</form>
@@ -242,10 +243,10 @@
 					<div class="contact">
 						<h4>Contáctanos</h4>
 						<div class="phone">
-							<p><i class="fa fa-phone"></i><span>+34 957 43 79 19</span></p>
+							<p><i class="fa fa-phone"></i><a href="tel:+34957437919" style="text-decoration: none; color: inherit;">+34 957 43 79 19</a></p>
 						</div>
 						<div class="email">
-							<p><i class="fa fa-envelope"></i> info@grupoitech.com</p>
+							<p><i class="fa fa-envelope"></i> <a href="mailto:info@grupoitech.com?subject=Contacto desde grupoitech.com" style="text-decoration: none; color: inherit;">info@grupoitech.com</a></p>
 						</div>
 						<!-- Newsletter oculto
 						<div class="subscribe">
@@ -303,6 +304,33 @@
 
 	<!-- Main JS -->
 	<script src="js/script.js"></script>
+
+	<!-- WhatsApp Form Handler -->
+	<script>
+		function sendWhatsapp(event) {
+			event.preventDefault();
+			
+			// Obtener valores del formulario
+			const name = document.getElementById('name').value;
+			const email = document.getElementById('email').value;
+			const phone = document.getElementById('phone').value;
+			const message = document.getElementById('message').value;
+			
+			// Construir el mensaje
+			const whatsappMessage = `Hola, me gustaría contactar con vosotros.%0A%0A*Nombre:* ${name}%0A*Email:* ${email}%0A*Teléfono:* ${phone}%0A*Mensaje:* ${message}`;
+			
+			// Número de WhatsApp (sin el +)
+			const whatsappNumber = '34627355297';
+			
+			// Crear el enlace de WhatsApp
+			const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+			
+			// Abrir WhatsApp
+			window.open(whatsappLink, '_blank');
+			
+			return false;
+		}
+	</script>
 
 </body>
 </html>
