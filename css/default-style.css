@@ -1,0 +1,40 @@
+
+body{
+	margin: 0;
+	padding: 0;
+	font-family: 'Open Sans', sans-serif;
+	font-size: 16px;
+	color: #6d6d6d;
+}
+h1, h2, h3, h4, h5, h6{
+	color: #232323;
+	font-weight: bold;
+	font-family: 'Nunito', sans-serif;
+}
+h1{
+	font-size: 48px;
+}
+h2{
+	font-size: 36px;
+}
+h3{
+	font-size: 24px;
+}
+h4{
+	font-size: 20px;
+}
+h5{
+	font-size: 18px;
+}
+h6{
+	font-size: 16px;
+}
+a{
+	-webkit-transition: 0.5s;
+	-moz-transition: 0.5s;
+	-o-transition: 0.5s;
+	transition: 0.5s;
+}
+a, a:hover{
+	text-decoration: none;
+}

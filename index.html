@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>iTech</title>
+
+	<!-- Open Sans Fonts -->
+
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+	<!-- Nunito Fonts -->
+
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap" rel="stylesheet">
+	
+	<!-- Bootstrap -->
+
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+
+	<!-- Bootstrap Icon -->
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+
+	<!-- Font Awesome -->
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+
+	<!-- Slick Slider -->
+
+	<link rel="stylesheet" type="text/css" href="slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="slick/slick-theme.css"/>
+
+	<!-- Owl Carousel -->
+
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+	<!-- Default Style -->
+
+	<link rel="stylesheet" href="css/default-style.css">
+
+	<!-- Main Stylesheet -->
+
+	<link rel="stylesheet" href="css/style.css">
+
+	<!-- Responsive -->
+
+	<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+	<header class="site-header">
+		<!-- SECCIÓN OCULTA: Barra superior de contacto (Top Bar)
+		<div class="top-bar">
+			<div class="container">
+				<div class="top-bar-wrapper">
+					<div class="top-info">
+						<ul>
+							<li><i class="fas fa-map-marker-alt"></i>91 Western Road, Brighton, England</li>
+							<li><i class="fas fa-headphones"></i>+44 1632 960896</li>
+						</ul>
+					</div>
+					<div class="top-right">
+						<div class="top-mail">
+							<i class="far fa-envelope"></i>
+							<a href="mailto:http://mail@example.com">mail@example.com</a>
+						</div>
+						<ul class="top-icons">
+							<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+							<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+							<li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+							<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		-->
+		<div class="menu-bar">
+			<div class="container">
+				<div class="menu-wrapper">
+					<a class="logo" href="index.html"><img src="images/main-logo.png" alt=""></a>
+					<div class="main-menu">
+						<ul class="menu-ul">
+							<li class="active">
+								<a href="index.html#top">Inicio</a>
+							</li>
+							<li><a href="#service-section">Servicios</a></li>
+							<!-- Blog oculto
+							<li><a href="blog.html">Blog</a></li>
+							-->
+							<li><a href="#contact-info">Contacto</a></li>
+						</ul>
+					</div>
+					<div class="menu-option">
+						<!-- Icono de búsqueda oculto
+						<div class="search-icon">
+							<i class="bi bi-search"></i>
+						</div>
+						-->
+						<!-- Botón Get Quote oculto
+						<div class="menu-btn">
+							<a href="#">Get Quote</a>
+						</div>
+						-->
+					</div>
+					<div class="menu-toggle"></div>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<section class="banner-section">
+		<div class="banner-carousel owl-carousel">
+			<div class="slide-item one">
+				<div class="image-layer" style="background-image: url('images/slide1.png');"></div>
+				<div class="container">
+					<div class="slide-content">
+						<h1>Venta y reparación de <span>ordenadores</span></h1>
+						<p>Ordenadores y portátiles nuevos y reacondicionados. Diagnóstico, reparación y puesta a punto.</p>
+						<div class="slide-button">
+							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button2" href="#">Saber más</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="slide-item two">
+				<div class="image-layer" style="background-image: url('images/slide2.png');"></div>
+				<div class="container">
+					<div class="slide-content">
+						<h1>Venta y alquiler de <span>TPVs</span></h1>
+						<p>Terminales punto de venta para comercio y hostelería, con instalación, soporte y mantenimiento.</p>
+						<div class="slide-button">
+							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button2" href="#">Saber más</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="slide-item three">
+				<div class="image-layer" style="background-image: url('images/slide3.png');"></div>
+				<div class="container">
+					<div class="slide-content">
+						<h1>Instalación de <span>redes</span></h1>
+						<p>Redes cableadas y WiFi estables y seguras para tu negocio o tu hogar.</p>
+						<div class="slide-button">
+							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button2" href="#">Saber más</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="slide-item four">
+				<div class="image-layer" style="background-image: url('images/slide4.png');"></div>
+				<div class="container">
+					<div class="slide-content">
+						<h1>Alarmas y <span>videovigilancia</span></h1>
+						<p>Instalación de alarmas sin cuotas y cámaras con acceso desde el móvil.</p>
+						<div class="slide-button">
+							<a class="button1" href="#">Pide presupuesto</a>
+							<a class="button2" href="#">Saber más</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section><!-- .banner-section -->
+
+	<!-- SECCIÓN OCULTA: Welcome to iTech (About Section)
+	<div class="about-section">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-6">
+					<div class="section-title left">
+						<h4>Welcome to iTech</h4>
+						<h2>Best Quality IT Service That We Provide</h2>
+						<div class="underline">
+							<div class="br-line"></div>
+						</div>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.</p>
+					</div>
+					<div class="bullet-point-text">
+						<ul>
+							<li><i class="bi bi-check2-circle"></i>Lorem Ipsum is dummy text of the typesetting industry.</li>
+							<li><i class="bi bi-check2-circle"></i>Integer egestas metus blandit sagittis vestibulum aliquet.</li>
+							<li><i class="bi bi-check2-circle"></i>Popular belief, Lorem Ipsum is not simply random text.</li>
+						</ul>
+					</div>
+					<div class="author">
+						<div class="image">
+							<img src="images/author.jpg" alt="">
+						</div>
+						<div class="name">
+							<h4>David Ambrose</h4>
+							<p>CEO & Founder</p>
+						</div>
+						<div class="sign">
+							<img src="images/sign.png" alt="">
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-6">
+					<div class="all-img">
+						<div class="bg bg1">
+							<img src="images/about-img1.jpg" alt="">
+						</div>
+						<div class="bg bg2">
+							<img src="images/about-img2.jpg" alt="">
+						</div>
+						<div class="bg3">
+							<span>25</span>
+							<h3>years experience</h3>
+						</div>
+						<div class="shape">
+							<div class="inner"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div><!-- #about-section -->
+
+	<div id="service-section">
+		<div class="container">
+			<div class="section-title center">
+				<h4>Servicios que Ofrecemos</h4>
+				<h2>Tecnología para empresas y particulares.</h2>
+				<div class="underline">
+					<div class="br-line"></div>
+				</div>
+				<p>Informática, TPV, redes y seguridad.</p>
+			</div>
+			<div class="row">
+				<div class="col-md-6 col-lg-3">
+					<div class="service-box">
+						<span class="service-number">01</span>
+						<div class="service-icon">
+							<i class="fas fa-laptop"></i>
+						</div>
+						<div class="service-content">
+							<h4>Venta y reparación de ordenadores</h4>
+							<p>Ordenadores y portátiles nuevos y reacondicionados. Diagnóstico, reparación y puesta a punto.</p>
+							<a href="#" class="service-btn"><i class="fa fa-arrow-right"></i>saber más</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<div class="service-box">
+						<span class="service-number">02</span>
+						<div class="service-icon">
+							<i class="fas fa-tv"></i>
+						</div>
+						<div class="service-content">
+							<h4>Venta y alquiler de TPVs</h4>
+							<p>Terminales punto de venta para comercio y hostelería, con instalación, soporte y mantenimiento.</p>
+							<a href="#" class="service-btn"><i class="fa fa-arrow-right"></i>saber más</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<div class="service-box">
+						<span class="service-number">03</span>
+						<div class="service-icon">
+							<i class="fas fa-network-wired"></i>
+						</div>
+						<div class="service-content">
+							<h4>Instalación de redes cableadas y wifi</h4>
+							<p>Redes cableadas y WiFi estables y seguras para tu negocio o tu hogar.</p>
+							<a href="#" class="service-btn"><i class="fa fa-arrow-right"></i>saber más</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<div class="service-box">
+						<span class="service-number">04</span>
+						<div class="service-icon">
+							<i class="fas fa-video"></i>
+						</div>
+						<div class="service-content">
+							<h4>Alarmas y videovigilancia</h4>
+							<p>Instalación de alarmas sin cuotas y cámaras con acceso desde el móvil.</p>
+							<a href="#" class="service-btn"><i class="fa fa-arrow-right"></i>saber más</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div><!-- #service-section -->
+
+	<!-- SECCIÓN OCULTA: Why Choose Us (Choose Us Section)
+	<div id="choose-us">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6">
+					<div class="image-area">
+						<img src="images/choose-us-img.jpg" alt="">
+					</div>
+				</div>
+				<div class="col-lg-6">
+					<div class="section-title left">
+						<h4>Why Choose Us</h4>
+						<h2>Best Quality Recruitment Staffing Agency</h2>
+						<div class="underline">
+							<div class="br-line"></div>
+						</div>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+					</div>
+					<div class="item-area">
+						<div class="icon-box">
+							<div class="icon">
+								<i class="fas fa-business-time"></i>
+							</div>
+							<div class="content">
+								<h4>Extensive Employment</h4>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+							</div>
+						</div>
+						<div class="icon-box">
+							<div class="icon">
+								<i class="fas fa-book-reader"></i>
+							</div>
+							<div class="content">
+								<h4>Dedicated Staff</h4>
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div><!-- #choose-us -->
+
+	<!-- SECCIÓN OCULTA: Team Member (Team Section)
+	<div id="team-section">
+		<div class="container">
+			<div class="section-title center">
+				<h4>Team Member</h4>
+				<h2>Honorable Member</h2>
+				<div class="underline">
+					<div class="br-line"></div>
+				</div>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+			</div>
+			<div class="row">
+				<div class="col-md-6 col-lg-4">
+					<div class="single-team">
+						<div class="team-inner">
+							<div class="team-image">
+								<img src="images/team01.jpg" alt="">
+								<div class="social-icons">
+									<ul>
+										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+										<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						
+						<div class="team-content">
+							<div class="team-description">
+								<h4>Stefina Williams</h4>
+								<p>Web Developer</p>
+							</div>
+							
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-4">
+					<div class="single-team">
+						<div class="team-inner">
+							<div class="team-image">
+								<img src="images/team02.jpg" alt="">
+								<div class="social-icons">
+									<ul>
+										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+										<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						
+						<div class="team-content">
+							<div class="team-description">
+								<h4>Stefina Williams</h4>
+								<p>Web Developer</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-4">
+					<div class="single-team">
+						<div class="team-inner">
+							<div class="team-image">
+								<img src="images/team03.jpg" alt="">
+								<div class="social-icons">
+									<ul>
+										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+										<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						
+						<div class="team-content">
+							<div class="team-description">
+								<h4>Stefina Williams</h4>
+								<p>Web Developer</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div><!-- #team-section -->
+
+
+	<!-- SECCIÓN OCULTA: Some Interecting Facts About Us (Call to Action)
+	<div id="call-to-action">
+		<div class="main-area">
+		<div class="container">
+			<div class="video">
+				<div class="video-icon">
+					<a href="#"><i class="far fa-play-circle"></i></a>
+				</div>
+				<h4>Some Interecting Facts About Us</h4>
+			</div>
+			<div class="counter-area">
+				<div class="row">
+					<div class="col-md-6 col-lg-3">
+						<div class="counter-wrapper">
+							<span class="counter">34763</span><span>+</span>
+							<h5>Happy Clients</h5>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-3">
+						<div class="counter-wrapper">
+							<span class="counter">200</span><span>+</span>
+							<h5>Complete Project</h5>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-3">
+						<div class="counter-wrapper">
+							<span class="counter">34763</span><span>+</span>
+							<h5>Cup of Tea</h5>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-3">
+						<div class="counter-wrapper">
+							<span class="counter">100</span><span>+</span>
+							<h5>Awards</h5>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		</div>
+
+		<div class="form-area">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-lg-4">
+						<div class="form-title">
+							<h4>Request to Call back</h4>
+						</div>
+					</div>
+					<div class="col-lg-8">
+						<form method="post" action="request-form-handler.php">
+							<input class="input-field" type="text" name="name" placeholder="Your name">
+							<input class="input-field" type="email" name="email" placeholder="Your email">
+							<input class="message-field" type="text" name="message" placeholder="Message">
+							<button type="submit">Send</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div><!-- #call-to-action -->
+
+	<!-- SECCIÓN OCULTA: Case Studies (Our Latest Projects)
+	<div id="case-studies">
+		<div class="container">
+			<div class="section-title center">
+				<h4>Case Studies</h4>
+				<h2>Our Latest Projects</h2>
+				<div class="underline">
+					<div class="br-line"></div>
+				</div>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+			</div>
+			<div class="row">
+				<div class="col-lg-4 col-md-6 order-lg-1 order-md-1">
+					<div class="item one">
+						<img src="images/case01.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-lg-4 col-md-6 order-lg-2 order-md-2 mt-sm-30">
+					<div class="item two">
+						<img src="images/case02.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-4 col-md-6 order-lg-3 order-md-3 mt-md-30 mt-sm-30">
+					<div class="item three">
+						<img src="images/case03.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-8 col-md-12 order-lg-4 order-md-5">
+					<div class="item four">
+						<img src="images/case04.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-4 col-md-6 order-lg-5 order-md-4">
+					<div class="item five">
+						<img src="images/case05.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-6 col-md-6 order-lg-6 order-md-6">
+					<div class="item six">
+						<img src="images/case06.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-6 col-md-6 order-lg-7 order-md-7">
+					<div class="item six">
+						<img src="images/case07.jpg" alt="">
+						<div class="action">
+							<span>commercial</span>
+							<h4>We are digital agency</h4>
+							<a href="#"><i class="fas fa-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div><!-- #case-studies -->
+
+
+	<!-- SECCIÓN OCULTA: Testimonios (Testimonial Section)
+	<div id="testimonial">
+		<div class="container">
+			<div class="testimonial-carousel owl-carousel">
+				<div class="testimonial-wrapper">
+					<div class="image">
+						<img src="images/avatar-1.jpg" alt="">
+					</div>
+					<div class="quote">
+						<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+					</div>
+					<div class="name">
+						<h4>Siobhán McFeeney</h4>
+						<p>Founder</p>
+					</div>
+				</div>
+				<div class="testimonial-wrapper">
+					<div class="image">
+						<img src="images/avatar-2.jpg" alt="">
+					</div>
+					<div class="quote">
+						<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+					</div>
+					<div class="name">
+						<h4>Angela Hammack</h4>
+						<p>Founder</p>
+					</div>
+				</div>
+				<div class="testimonial-wrapper">
+					<div class="image">
+						<img src="images/avatar-3.jpg" alt="">
+					</div>
+					<div class="quote">
+						<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+					</div>
+					<div class="name">
+						<h4>Cristiano Ronaldo</h4>
+						<p>Founder</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div><!-- #testimonial -->
+	-->
+
+	<!-- SECCIÓN OCULTA: Blog (Latest Blog Posts)
+	<div id="blog" class="style1">
+		<div class="container">
+			<div class="section-title style-two left">
+				<div class="text-wrapper">
+				<h4>Blog</h4>
+				<h2>Latest Blog Posts</h2>
+				<div class="underline">
+					<div class="br-line"></div>
+				</div>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.</p>
+				</div>
+				<div class="button">
+					<a href="#">See All Posts</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-6 col-lg-4">
+					<div class="single-blog">
+						<div class="thumb">
+							<a href="#"><img src="images/blog-01.jpg" alt=""></a>
+						</div>
+						<div class="content">
+							<div class="meta">
+								<ul>
+									<li>By <a href="#">iTech</a></li>
+									<li>January 01, 2021</li>
+									<li class="share"><a href="#"><i class="fas fa-share-alt"></i></a></li>
+								</ul>
+							</div>
+							<div class="title">
+								<h3>The Easiest Way to Become a Successful Writer</h3>
+							</div>
+							<div class="description">
+								<p>Purus faucibus ornare suspendisse sed nisi lacus sed viverra. Vitae purus faucibus ornare suspendisse sed. Ut aliquam purus sit</p>
+							</div>
+							<div class="button">
+								<a href="#"><i class="fas fa-arrow-right"></i>Read More</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-4">
+					<div class="single-blog">
+						<div class="thumb">
+							<a href="#"><img src="images/blog-02.jpg" alt=""></a>
+						</div>
+						<div class="content">
+							<div class="meta">
+								<ul>
+									<li>By <a href="#">iTech</a></li>
+									<li>January 01, 2021</li>
+									<li class="share"><a href="#"><i class="fas fa-share-alt"></i></a></li>
+								</ul>
+							</div>
+							<div class="title">
+								<h3>The Most Popular Business Website</h3>
+							</div>
+							<div class="description">
+								<p>Purus faucibus ornare suspendisse sed nisi lacus sed viverra. Vitae purus faucibus ornare suspendisse sed. Ut aliquam purus sit</p>
+							</div>
+							<div class="button">
+								<a href="#"><i class="fas fa-arrow-right"></i>Read More</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-4">
+					<div class="single-blog">
+						<div class="thumb">
+							<a href="#"><img src="images/blog-03.jpg" alt=""></a>
+						</div>
+						<div class="content">
+							<div class="meta">
+								<ul>
+									<li>By <a href="#">iTech</a></li>
+									<li>January 01, 2021</li>
+									<li class="share"><a href="#"><i class="fas fa-share-alt"></i></a></li>
+								</ul>
+							</div>
+							<div class="title">
+								<h3>5 Common Wordpress Plugin for Business</h3>
+							</div>
+							<div class="description">
+								<p>Purus faucibus ornare suspendisse sed nisi lacus sed viverra. Vitae purus faucibus ornare suspendisse sed. Ut aliquam purus sit</p>
+							</div>
+							<div class="button">
+								<a href="#"><i class="fas fa-arrow-right"></i>Read More</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- SECCIÓN: Contacto -->
+	<div class="contact-info" id="contact-info">
+		<div class="container">
+			<div class="section-title center">
+				<h4>Ponte en Contacto</h4>
+				<h2>¿Necesitas Ayuda?</h2>
+				<div class="underline">
+					<div class="br-line"></div>
+				</div>
+				<p>Contacta con nosotros y te responderemos lo antes posible.</p>
+			</div>
+			<div class="row">
+				<div class="col-md-4">
+					<div class="contact-box">
+						<div class="icon"><i class="fa fa-map"></i></div>
+						<div class="text">
+							<h4>Dirección</h4>
+							<p>C/ Mercurio, 1 - Local.<br>Córdoba, 14014 (España)</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="contact-box">
+						<div class="icon"><i class="fas fa-phone-alt"></i></div>
+						<div class="text">
+							<h4>Teléfono</h4>
+							<p>+34 957 43 79 19</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="contact-box">
+						<div class="icon"><i class="far fa-envelope"></i></div>
+						<div class="text">
+							<h4>Email</h4>
+							<p>info@grupoitech.com</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="contact-form">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6">
+					<form method="post" action="contact-form-handler.php">
+						<div class="row">
+							<div class="col-md-6">
+								<input type="text" name="name" placeholder="Tu Nombre">
+							</div>
+							<div class="col-md-6">
+								<input type="email" name="email" placeholder="Tu Email">
+							</div>
+							<div class="col-md-6">
+								<input type="text" name="phone" placeholder="Tu Teléfono">
+							</div>
+							<div class="col-md-6">
+								<input type="text" name="website" placeholder="Tu Sitio Web">
+							</div>
+							<div class="col-md-12">
+								<textarea name="message" id="" cols="30" rows="10" placeholder="Mensaje"></textarea>
+							</div>
+							<div class="col-md-12">
+								<button type="submit" class="contact-button">Enviar</button>
+							</div>
+						</div>
+					</form>
+				</div>
+				<div class="col-md-6">
+					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4366.279761897949!2d-4.75482342325745!3d37.892073305392934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6cdf4b334cf717%3A0xc40ef52e263937e0!2sGRUPO%20ITECH%20-%20Inform%C3%A1tica%2C%20videovigilancia%2C%20alarmas%2C%20TPVs.!5e1!3m2!1ses!2ses!4v1796609171466!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer -->
+
+	<footer id="footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6 col-lg-3">
+					<div class="about">
+						<img src="images/main-logo-white.png" alt="">
+						<p>Soluciones tecnológicas para empresas y particulares: ordenadores, TPVs, redes y sistemas de seguridad. Instalación, soporte y mantenimiento cerca de ti.</p>
+						<!-- Redes sociales ocultas
+						<div class="social-icon">
+							<a href="#"><i class="fab fa-facebook-f"></i></a>
+							<a href="#"><i class="fab fa-twitter"></i></a>
+							<a href="#"><i class="fab fa-instagram"></i></a>
+							<a href="#"><i class="fab fa-linkedin-in"></i></a>
+						</div>
+						-->
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<div class="quick-link">
+						<h4>Enlaces rápidos</h4>
+						<ul>
+							<li><a href="#service-section">Venta y reparación de ordenadores</a></li>
+							<li><a href="#service-section">Venta y alquiler de TPVs</a></li>
+							<li><a href="#service-section">Redes cableadas y WiFi</a></li>
+							<li><a href="#service-section">Alarmas y videovigilancia</a></li>
+							<li><a href="#top">Sobre nosotros</a></li>
+							<li><a href="#contact-info">Contacto</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<div class="address">
+						<h4>Nuestra Dirección</h4>
+						<img src="images/img-footer-map.png" alt="">
+						<p><i class="fas fa-map-marker-alt"></i><span>C/ Mercurio, 1 - Local.<br>Córdoba, 14014 (España)</span></p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<div class="contact">
+						<h4>Contáctanos</h4>
+						<div class="phone">
+							<p><i class="fa fa-phone"></i><span>+34 957 43 79 19</span></p>
+						</div>
+						<div class="email">
+							<p><i class="fa fa-envelope"></i> info@grupoitech.com</p>
+						</div>
+						<!-- Newsletter oculto
+						<div class="subscribe">
+							<p>Suscríbete a nuestro Newsletter</p>
+							<form action="#">
+								<input type="text" placeholder="Tu correo">
+								<button type="submit"><i class="fas fa-arrow-right"></i></button>
+							</form>
+						</div>
+						-->
+					</div>
+				</div>
+			</div>
+			<div class="copyright">
+				<div class="left">
+					<p>Copyright © 2026 GrupoITECH. Todos los derechos reservados.</p>
+				</div>
+				<!-- Enlaces de pie ocultos
+			<div class="copyright-menu">
+					<ul>
+						<li><a href="#">Terms & Condition</a></li>
+						<li><a href="#">Privacy Policy</a></li>
+						<li><a href="#">Contact Us</a></li>
+					</ul>
+				</div>
+			-->
+			</div>
+		</div>
+	</footer>
+
+	<!-- Search Popup -->
+
+	<div class="search-popup">
+		<button class="close-search"><i class="bi bi-x"></i></button>
+		<form method="get" action="#">
+			<div class="form-group">
+				<input type="search" name="search-field" value="" placeholder="Search Here" required="">
+				<button type="submit"><i class="bi bi-search"></i></button>
+			</div>
+		</form>
+	</div>
+
+	<!-- jQuery -->
+	<script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+
+	<!-- Slick Slider -->
+	<script src="slick/slick.min.js"></script>
+
+	<!-- Owl Carousel -->
+	<script src="js/owl.carousel.min.js"></script>
+
+	<!-- Counter -->
+	<script src="http://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+	<script src="js/jquery.counterup.min.js"></script>
+
+	<!-- Main JS -->
+	<script src="js/script.js"></script>
+
+</body>
+</html>
