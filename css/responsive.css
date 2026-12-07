@@ -7,10 +7,13 @@
 		height: 100px;
 	}
 	.sticky-menu{
-		background-color: #fff;
+		background-color: #222 !important;
 	}
 	.sticky-menu .menu-wrapper .main-menu ul li a {
-		color: #222;
+		color: #fff;
+	}
+	.sticky-menu .menu-wrapper .menu-toggle {
+		color: #fff;
 	}
 	.menu-bar{
 		position: fixed;
